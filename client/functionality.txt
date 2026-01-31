@@ -1,0 +1,34 @@
+1. Orders
+2. Payment
+3. Search and filter
+4. Rating and Review
+5. Add to cart/Wishlist
+6. Offers and discounts
+
+***************************************************************************
+Submission of website contents.
+
+CIE-1 Submission - The website should contain following PHP pages (You can add more pages based on your defination), Designing must be done using Bootstrap. The website design must be mobile responsive.
+Home
+Photo Gallery/Services/ Products etc…
+Contact us
+About us
+Login
+Register
+***************************************************************
+CIE-2 Submission - The website must include authentication and jquery validations.
+Login
+Registration
+Notification for Forgot Password
+Form Validation
+Edit profile
+Change password
+*************************************
+TSEE Submission - The students must implement any 6 additional functionalities including user panel and admin panel with database connectivity.
+The additional functionalities may include the following and can change as per the definition selected by the students:
+Shopping cart for E-Commerce Websites.
+Sending feedback through mail to the admin.
+Filtering and searching the products/services based on criteria.
+Other users than admin and end user.
+Customize the design of the website from the admin panel.
+Admin can add posts on the website and send notification about the post.
